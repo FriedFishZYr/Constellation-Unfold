@@ -1,0 +1,24 @@
+# Dependencies, developer settings and operating system files
+node_modules/
+.npm/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+*.log
+coverage/
+test-results/
+playwright-report/
+.impeccable/
+
+# Rebuilt with npm run build
+/Constellation-Unfold-*-Preview.html
+/extension/*.js
+/extension/THREE-LICENSE.txt
+/extension/CREDITS.md
+/extension/PRIVACY.md
