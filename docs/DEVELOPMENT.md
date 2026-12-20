@@ -16,7 +16,7 @@ The build creates the unpacked Manifest V3 extension in `extension/` and the sta
 
 ## v1.0.0 browser checks
 
-The 20 December 2026 release passed all 68 automated tests. Manual checks of the same unpacked build on live Stellarium Web found no functional failures in the following paths on macOS.
+All 69 automated tests passed, including the check for bundled notices. The packaging update left the extension scripts unchanged. Earlier manual checks on live Stellarium Web found no functional failures in the following paths on macOS.
 
 | Browser | Observed behavior |
 | --- | --- |
@@ -56,4 +56,4 @@ In the standalone preview, open Orion and compare Earth and Side. Select Alnilam
 
 ## Bundled notices
 
-The build copies the Three.js license, [catalog credits](../data/CREDITS.md) and [privacy notice](../PRIVACY.md) into the unpacked extension. The preview embeds the Three.js license and catalog credits.
+The build copies the [project MIT license](../LICENSE) to `extension/LICENSE.txt` alongside `THREE-LICENSE.txt`, the [catalog credits](../data/CREDITS.md) and the [privacy notice](../PRIVACY.md). The standalone preview embeds both licenses and the catalog credits in an HTML comment. Keep all four notices in the extension ZIP, with `manifest.json` at the archive root.

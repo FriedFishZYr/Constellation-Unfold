@@ -19,6 +19,7 @@ playwright-report/
 # Rebuilt with npm run build
 /Constellation-Unfold-*-Preview.html
 /extension/*.js
+/extension/LICENSE.txt
 /extension/THREE-LICENSE.txt
 /extension/CREDITS.md
 /extension/PRIVACY.md

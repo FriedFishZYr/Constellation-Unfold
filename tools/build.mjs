@@ -36,6 +36,7 @@ function bundle(entryPoints, data) {
 await Promise.all([
   bundle(['src/content.js','src/bridge.js'], viewerCatalog),
   bundle(['src/worker.js'], toolbarCatalog),
+  copyFile('LICENSE','extension/LICENSE.txt'),
   copyFile('node_modules/three/LICENSE','extension/THREE-LICENSE.txt'),
   copyFile('data/CREDITS.md','extension/CREDITS.md'),
   copyFile('PRIVACY.md','extension/PRIVACY.md')
